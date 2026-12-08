@@ -10,7 +10,7 @@
       <link>{{SITE_URL}}</link>
     </image>
     <generator>coil — https://github.com/mluggy/coil</generator>
-    <lastBuildDate>Fri, 20 Nov 2026 23:38:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:22:41 GMT</lastBuildDate>
     <atom:link href="{{SITE_URL}}/rss.xml" rel="self" type="application/rss+xml" />
     <copyright>מיכאל לוגסי</copyright>
     <language>he</language>
@@ -1088,6 +1088,23 @@
       <itunes:episodeType>full</itunes:episodeType>
       <dc:creator>מיכאל לוגסי</dc:creator>
       <podcast:transcript url="{{SITE_URL}}/s2e62.srt" type="application/x-subrip" rel="captions" language="he" />
+    </item>
+    <item>
+      <title>איך לבנות חברה ב-2027</title>
+      <description>כולם כבר יודעים שסוכנים זה העתיד, אבל Software Factory מייצר קוד, ורוב מה שחברה עושה הוא לא קוד. ב-Software Factory שואלים כמה PRs מזגתם השבוע. ב-Company OS - כמה החלטות כבר לא צריכות אתכם.</description>
+      <link>{{SITE_URL}}/63</link>
+      <guid isPermaLink="false">michael-he-s2e63</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="{{SITE_URL}}/s2e63.mp3" length="20562596" type="audio/mpeg" />
+      <itunes:summary>כולם כבר יודעים שסוכנים זה העתיד, אבל Software Factory מייצר קוד, ורוב מה שחברה עושה הוא לא קוד. ב-Software Factory שואלים כמה PRs מזגתם השבוע. ב-Company OS - כמה החלטות כבר לא צריכות אתכם.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>14:15</itunes:duration>
+      <itunes:image href="{{SITE_URL}}/s2e63.jpg" />
+      <itunes:season>2</itunes:season>
+      <itunes:episode>63</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <dc:creator>מיכאל לוגסי</dc:creator>
+      <podcast:transcript url="{{SITE_URL}}/s2e63.srt" type="application/x-subrip" rel="captions" language="he" />
     </item>
   </channel>
 </rss>
