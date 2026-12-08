@@ -958,3 +958,16 @@ episodes:
     amazon_id: 3a77a7a5-ecea-4dd3-b221-e11fd83fe081
     apple_id: "1000803211544"
     duration: "18:43"
+  63:
+    season: 2
+    title: איך לבנות חברה ב-2027
+    description:
+      כולם כבר יודעים שסוכנים זה העתיד, אבל Software Factory מייצר קוד,
+      ורוב מה שחברה עושה הוא לא קוד. ב-Software Factory שואלים כמה PRs מזגתם השבוע.
+      ב-Company OS - כמה החלטות כבר לא צריכות אתכם.
+    date: "2026-12-08"
+    guid: michael-he-s2e63
+    spotify_id:
+    youtube_id:
+    amazon_id:
+    apple_id: ""
